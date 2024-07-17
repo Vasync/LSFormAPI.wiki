@@ -8,7 +8,7 @@ Instructions for creating forms are here:
 <a href="https://github.com/LootSpace369/LSFormAPI/wiki/CustomForm">CustomForm</a><br>
 <a href="https://github.com/LootSpace369/LSFormAPI/wiki/ModalForm">CustomForm</a>
 
-##Path
+## Path
 At the top of the plugin add:
 ```PHP
 use LootSpace369\lsform\SimpleForm;
