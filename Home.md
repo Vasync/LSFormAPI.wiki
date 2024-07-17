@@ -4,9 +4,9 @@ Welcome to the LSFormAPI wiki!
 ## How to use?
 Instructions for creating forms are here:
 
-<a href="https://github.com/LootSpace369/LSFormAPI/wiki/SimpleForm">CustomForm</a><br>
+<a href="https://github.com/LootSpace369/LSFormAPI/wiki/SimpleForm">SimpleForm</a><br>
 <a href="https://github.com/LootSpace369/LSFormAPI/wiki/CustomForm">CustomForm</a><br>
-<a href="https://github.com/LootSpace369/LSFormAPI/wiki/ModalForm">CustomForm</a>
+<a href="https://github.com/LootSpace369/LSFormAPI/wiki/ModalForm">ModalForm</a>
 
 ## Path
 At the top of the plugin add:
