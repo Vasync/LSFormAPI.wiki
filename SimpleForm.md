@@ -16,3 +16,10 @@ public function sendSimpleForm(Player $player): void {
         $player->sendForm($form);
     }
 ```
+If you want to attach an image to the Form, do the following:
+
+Example:
+```PHP
+->addButton("Yes","https://www.flaticon.com/free-icon/succes_12029181");
+->addButton("No","textures\png\image.png");
+```
