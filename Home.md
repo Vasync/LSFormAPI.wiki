@@ -8,6 +8,9 @@ Instructions for creating forms are here:
 <a href="https://github.com/LootSpace369/LSFormAPI/wiki/CustomForm">CustomForm</a><br>
 <a href="https://github.com/LootSpace369/LSFormAPI/wiki/ModalForm">ModalForm</a>
 
+### More succinctly:
+<a href="https://github.com/LootSpace369/LSFormAPI/wiki/Super-short-code">Super Method</a>
+
 ## Path
 At the top of the plugin add:
 ```PHP
