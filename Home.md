@@ -14,11 +14,11 @@ Instructions for creating forms are here:
 ## Path
 At the top of the plugin add:
 ```PHP
-use LootSpace369\lsform\SimpleForm;
+use LootSpace369\LSFormAPI\SimpleForm;
 ```
 ```PHP
-use LootSpace369\lsform\CustomForm;
+use LootSpace369\LSFormAPI\CustomForm;
 ```
 ```PHP
-use LootSpace369\lsform\ModalForm;
+use LootSpace369\LSFormAPI\ModalForm;
 ```
