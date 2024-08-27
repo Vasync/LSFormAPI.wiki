@@ -4,21 +4,21 @@ Welcome to the LSFormAPI wiki!
 ## How to use?
 Instructions for creating forms are here:
 
-<a href="https://github.com/LootSpace369/LSFormAPI/wiki/SimpleForm">SimpleForm</a><br>
-<a href="https://github.com/LootSpace369/LSFormAPI/wiki/CustomForm">CustomForm</a><br>
-<a href="https://github.com/LootSpace369/LSFormAPI/wiki/ModalForm">ModalForm</a>
+<a href="https://github.com/Vasync/LSFormAPI/wiki/SimpleForm">SimpleForm</a><br>
+<a href="https://github.com/Vasync/LSFormAPI/wiki/CustomForm">CustomForm</a><br>
+<a href="https://github.com/Vadsync/LSFormAPI/wiki/ModalForm">ModalForm</a>
 
 ### More succinctly:
-<a href="https://github.com/LootSpace369/LSFormAPI/wiki/Super-short-code">Super Method</a>
+<a href="https://github.com/Vasync/LSFormAPI/wiki/Super-short-code"><img src="https://img.shields.io/badge/Super-Method-red"></a>
 
 ## Path
 At the top of the plugin add:
 ```PHP
-use LootSpace369\LSFormAPI\SimpleForm;
+use Vasync\LSFormAPI\SimpleForm;
 ```
 ```PHP
-use LootSpace369\LSFormAPI\CustomForm;
+use Vasync\LSFormAPI\CustomForm;
 ```
 ```PHP
-use LootSpace369\LSFormAPI\ModalForm;
+use Vasync\LSFormAPI\ModalForm;
 ```
